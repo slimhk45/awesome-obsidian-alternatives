@@ -26,6 +26,7 @@ Implementations listed here require an importer step for Obsidian vaults due to 
 [^4]: This prevents changing the scope of the vault, such as combining two separate vaults in a single parent vault.
 
 - [**HelixNotes**](https://codeberg.org/ArkHost/HelixNotes) → cross-platform, UpNote-like UI
+- [**Numen**](https://github.com/jiva-studio/numen) → cross-platform, graph view and spaced-repetition flashcards
 
 
 # 🚀 Tech Stack for Building Obsidian Clones
