@@ -12,6 +12,7 @@ To be listed here, the FOSS Obsidian clone must work with the Obsidian vault for
 [^2]: The link handler indexes all vault paths alphanumerically and resolves links using path suffixes. Backlinks are automatically updated when paths are renamed. When two suffix homonyms are introduced in the index—by adding or renaming a path—existing links to the lowest-ranking homonym are prefixed to maintain uniqueness. Aliases in sync with the base file name are added to hide these inconvenient prefixes from the reading view.
 [^3]: Optional features may include cross-platform support, P2P sync/collab, secondary YAML metadata, metadata views (graph/base/orphans/homonyms), and icon-enhanced links/file explorer.
 
+- **[Opensidian](https://opensidian.org/)** → cross-platform, canvas supported, graph, excalidraw core plugin, base planned
 - **[Lokus](https://github.com/lokus-ai/lokus)** → cross-platform, canvas supported[^5], graph and base views supported
 - **[Otterly](https://github.com/ajkdrag/otterly)** → cross-platform, canvas planned
 - **[Cherit](https://github.com/Keshav-writes-code/Cherit)** → cross-platform, canvas planned
